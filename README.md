@@ -1,0 +1,1 @@
+# Lovas_Tam-s_Szakdolgozat_2026
