@@ -1,0 +1,55 @@
+/sessions/rcw-01x2bgtvxe2cb3u37hrmmhnn/mnt/Szakdoga/GitHub_feltoltes/elemzes/elemzes.py:61: FutureWarning: Starting with pandas version 3.0 all arguments of to_excel except for the argument 'excel_writer' will be keyword-only.
+  pd.DataFrame({'Megjegyzés':[
+/sessions/rcw-01x2bgtvxe2cb3u37hrmmhnn/mnt/Szakdoga/GitHub_feltoltes/elemzes/elemzes.py:69: FutureWarning: Starting with pandas version 3.0 all arguments of to_excel except for the argument 'excel_writer' will be keyword-only.
+  D.to_excel(w,'adattabla',index=False); T.to_excel(w,'osszevetes_alap',index=False)
+/sessions/rcw-01x2bgtvxe2cb3u37hrmmhnn/mnt/Szakdoga/GitHub_feltoltes/elemzes/elemzes.py:70: FutureWarning: Starting with pandas version 3.0 all arguments of to_excel except for the argument 'excel_writer' will be keyword-only.
+  S.to_excel(w,'erzekenyseg'); L.rename(columns=dict(zip(D.partner,D.orszag))).to_excel(w,'egy_kihagyasa'); P.to_excel(w,'parok',index=False); RB.to_excel(w,'tajvan_robusztussag',index=False)
+                                          változó  reagálók (n)  reagálók medián reagálók min–max  nem reagálók (n)  nem reagálók medián nem reagálók min–max  átfedési arány (%)
+                        Kitettség (millió EUR/év)             5          2676.44   673.24–6433.06                 6              1017.51      492.63–10311.81               70.00
+                    Kitettség az áruexport %-ában             5             1.10        0.32–1.59                 6                 2.78           0.42–20.96               16.67
+          CBAM-áruk aránya az uniós importban (%)             5             7.55       2.07–10.08                 6                15.52           2.86–56.91               23.33
+                                     GDP/fő (USD)             5          9470.33 1985.93–42594.35                 6              5430.61      502.51–45602.53               56.67
+                     Szabályozási minőség (0–100)             5            53.42      50.81–84.44                 6                43.64          37.13–73.66               90.00
+                   Ipar hozzáadott értéke (GDP %)             5            25.83      17.90–36.25                 6                32.96          24.28–43.54               36.67
+                   Üzemanyag-export (áruexport %)             5             8.68       1.75–13.68                 6                47.70          23.13–96.11                0.00
+      Szénarány a villamosenergia-termelésben (%)             5            42.57       3.59–75.81                 6                 0.00           0.00–16.21               93.33
+Fosszilis arány a villamosenergia-termelésben (%)             5            62.15      16.40–85.69                 6                94.51          19.45–99.01               20.00
+                 CO₂-intenzitás (kg/nemzetközi $)             5             0.26        0.15–0.41                 6                 0.29            0.20–0.47               26.67
+
+                                                   Alap (95%, 2. szint kimarad) [5 vs 6]  2. szint = reagáló (tág) [8 vs 6]  2. szint = nem reagáló (szigorú) [5 vs 9]  90% [4 vs 4]  98% [8 vs 11]  2021. júl. kezdőpont (VN kizárva) [4 vs 6]  OR és BY nélkül [5 vs 4]  Egyesült Királyság nélkül [4 vs 6]  Egy reagáló kihagyása: min  Egy reagáló kihagyása: max Kihagyáskor legnagyobb eltérést okozó ország
+Kitettség (millió EUR/év)                                                           70.0                               46.0                                       80.0          75.0           66.0                                        83.0                      85.0                                67.0                        67.0                        83.0                                     Viet Nam
+Kitettség az áruexport %-ában                                                       17.0                               19.0                                       22.0          25.0           26.0                                        21.0                      25.0                                12.0                        12.0                        21.0                                     Viet Nam
+CBAM-áruk aránya az uniós importban (%)                                             23.0                               27.0                                       33.0          19.0           28.0                                        29.0                      20.0                                25.0                        21.0                        29.0                                     Viet Nam
+GDP/fő (USD)                                                                        57.0                               58.0                                       51.0          56.0           57.0                                        62.0                      60.0                                50.0                        50.0                        67.0                                        India
+Szabályozási minőség (0–100)                                                        90.0                               88.0                                       73.0          88.0           84.0                                        92.0                      85.0                                88.0                        88.0                        92.0                               United Kingdom
+Ipar hozzáadott értéke (GDP %)                                                      37.0                               46.0                                       31.0          25.0           35.0                                        25.0                      35.0                                46.0                        25.0                        46.0                                       Taiwan
+Üzemanyag-export (áruexport %)                                                       0.0                                6.0                                       11.0           0.0            5.0                                         0.0                       0.0                                 0.0                         0.0                         0.0                               United Kingdom
+Szénarány a villamosenergia-termelésben (%)                                         93.0                               88.0                                       80.0          88.0           98.0                                        92.0                     100.0                                96.0                        92.0                        96.0                               United Kingdom
+Fosszilis arány a villamosenergia-termelésben (%)                                   20.0                               33.0                                       18.0          31.0           24.0                                        21.0                      20.0                                21.0                        17.0                        25.0                                       Brazil
+CO₂-intenzitás (kg/nemzetközi $)                                                    27.0                               40.0                                       27.0          19.0           17.0                                        12.0                      35.0                                33.0                        12.0                        33.0                                     Viet Nam
+
+       reagáló                  pár  távolság
+United Kingdom   Russian Federation      1.14
+         India                Egypt      1.22
+        Taiwan United Arab Emirates      0.80
+        Brazil              Belarus      1.07
+      Viet Nam              Algeria      0.40
+
+                   változó  Tajvan értéke  átfedési arány (%)
+              Ipar (GDP %)           33.0                30.0
+              Ipar (GDP %)           34.0                30.0
+              Ipar (GDP %)           35.0                33.3
+              Ipar (GDP %)           35.4                36.7
+              Ipar (GDP %)           36.0                36.7
+              Ipar (GDP %)           37.0                36.7
+      Üzemanyag-export (%)            1.5                 0.0
+      Üzemanyag-export (%)            2.0                 0.0
+      Üzemanyag-export (%)            4.0                 0.0
+      Üzemanyag-export (%)            6.0                 0.0
+      Üzemanyag-export (%)            8.0                 0.0
+      Üzemanyag-export (%)           10.0                 0.0
+Kitettség az exportban (%)            0.7                16.7
+Kitettség az exportban (%)            0.8                16.7
+Kitettség az exportban (%)            0.9                16.7
+Kitettség az exportban (%)            1.0                16.7
+Kitettség az exportban (%)            1.0                16.7
